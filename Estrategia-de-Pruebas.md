@@ -148,7 +148,7 @@ En la **semana 8** se realizará la **presentación de los resultados obtenidos*
 
 **Diagrama Gantt del Proyecto**
 
-![imagen](https://user-images.githubusercontent.com/111321436/205493609-8d627aab-7d79-4f04-8b07-be8e65400a2d.png)
+![imagen](https://user-images.githubusercontent.com/111321436/205503975-0bb06a21-b4df-4f5c-9e1c-4af9704c19d6.png)
 
 **Distribución de pruebas**
 
