@@ -47,9 +47,13 @@ https://prezi.com/view/V6JRv9wyD2lDLG3KgP0P/
 
 **2.1 Objetivos**
 
-1. Utiliza las diferentes herramientas y estrategias de pruebas que se han adquirido para ejecutar las pruebas
-2. Encontrar la mayor cantidad de defectos posibles en la aplicación de Ghost
-3. Reportar los defectos para que el equipo de desarrollo se encargue de solucionarlos
+1. Comprender el funcionamiento general de la aplicación bajo pruebas mediante el uso de pruebas
+   exploratorias manuales, enfocadas en las funcionalidades de esta.
+2. Definir los casos de prueba para las pruebas automatizadas de regresión, a partir de la información
+obtenida de las pruebas exploratorias.
+3. Automatizar pruebas de regresión que permitan detectar errores en la aplicación bajo pruebas.
+4. Realizar las pruebas de reconocimiento mediante oráculos implícitos y con esto, decidir las horas
+maquinas que se invertirán en los monkeys y rippers.
 
 **2.2 Duración de la iteración de pruebas:**
 
