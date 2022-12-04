@@ -144,7 +144,7 @@ En la **semana 6** se desplegará una nueva versión de Ghost y para identificar
 
 En la **semana 7** , por motivos de restricciones en el presupuesto , se tuvo que retirar los dos ingenieros adicionados en la semana 2.Por lo que los dos ingenieros iniciales estarán encargados de efectuar las **pruebas e2e complementadas por técnicas de generación de datos** (aleatorias , pseudoaleatorias , apriori)
 
-En la semana 8 se realizará la **presentación de los resultados obtenidos** y se realizara la **retrospectiva** correspondiente para identificar puntos de retroalimentación y mejora en el proceso de pruebas implementado.
+En la **semana 8** se realizará la **presentación de los resultados obtenidos** y se realizara la **retrospectiva** correspondiente para identificar puntos de retroalimentación y mejora en el proceso de pruebas implementado.
 
 **Diagrama Gantt del Proyecto**
 
